@@ -1,0 +1,60 @@
+('Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+ 'GUI\\ScheduleTrans GUI.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'Z:\\VC Program\\Schedule Transformation\\build\\ScheduleTrans '
+   'GUI\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   '\\\\A12\\Divinsword\\VC Program\\Schedule '
+   'Transformation\\venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   '\\\\A12\\Divinsword\\VC Program\\Schedule '
+   'Transformation\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   '\\\\A12\\Divinsword\\VC Program\\Schedule '
+   'Transformation\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('ScheduleTrans GUI',
+   '\\\\A12\\Divinsword\\VC Program\\Schedule Transformation\\ScheduleTrans '
+   'GUI.py',
+   'PYSOURCE')],
+ 'python313.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
